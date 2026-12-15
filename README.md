@@ -1,6 +1,6 @@
 <div align="center">
 
-# Trương Nhật Duy (Truong Nhat Duy)
+# Truong Nhat Duy
 
 **Applied economist · Public policy · Development economics**
 
