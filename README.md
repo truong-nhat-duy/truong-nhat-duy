@@ -51,7 +51,7 @@ I state the estimand first, use the simplest design that identifies it, and say 
 | Dec 2025 – Apr 2026 | [Housing credit constraints of low-income urban households](https://github.com/truong-nhat-duy/housing-credit-constraints-low-income-households-vietnam) | Heckman selection models | Thesis proposal and draft |
 | Dec 2025 – Mar 2026 | [Health insurance and out-of-pocket spending](https://github.com/truong-nhat-duy/health-insurance-out-of-pocket-spending-vietnam) | VHLSS, TVSEP | Group course project (4 authors) |
 | Oct – Dec 2025 | [Residential electricity demand with time-of-use pricing](https://github.com/truong-nhat-duy/residential-electricity-demand-qaids-tou-vietnam) | QAIDS, VHLSS 2022 | Course project |
-| Sep 2025 – | Housing affordability in Ho Chi Minh City | Proposal and code | Ongoing; repository private |
+| Sep 2025 – | Housing affordability in Vietnam| Proposal and code | Ongoing; repository private |
 
 ## Data tools
 
