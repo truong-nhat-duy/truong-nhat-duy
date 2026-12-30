@@ -35,107 +35,106 @@ I study how public policy changes outcomes for firms and households in Vietnam. 
 
 > *I state the estimand first, use the simplest design that identifies it, and say plainly when the data support only a conditional association.*
 
-* 💼 **Banking & Credit Underwriting:** ~11 years in Vietnamese commercial banking (credit analysis, borrower screening, corporate risk assessment).
-* 🎓 **Empirical Policy Evaluation:** Taxation, household finance, urban transport (TOD & land value capture), climate/agricultural risk, and economic complexity.
-* 💻 **Reproducible Research & Data Stack:** Building automated financial pipelines (`Python` · `DuckDB`) and bilingual (`VI/EN`) empirical replication workflows (`Stata` · `R` · `Python` · `LaTeX`).
+- 💼 **Banking & Credit Underwriting:** ~11 years in Vietnamese commercial banking (credit analysis, borrower screening, corporate risk assessment).
+- 🎓 **Empirical Policy Evaluation:** Taxation, household finance, urban transport (TOD & land value capture), climate/agricultural risk, and economic complexity.
+- 💻 **Reproducible Research & Data Stack:** Building automated financial pipelines (`Python` · `DuckDB`) and bilingual (`VI/EN`) empirical replication workflows (`Stata` · `R` · `Python` · `LaTeX`).
+- 📌 **Featured Repositories:** [VietFin Analytics](https://github.com/truong-nhat-duy/vietfin-analytics) · [VAT Stimulus & Complexity](https://github.com/truong-nhat-duy/vietnam-vat-stimulus-complexity) · [Aquaculture Insurance (Mekong Delta)](https://github.com/truong-nhat-duy/subsidised-aquaculture-insurance-mekong-delta) · [Vietnam Competitiveness Atlas](https://github.com/truong-nhat-duy/vn-competitiveness-atlas) · [Metro Line 1 HCMC](https://github.com/truong-nhat-duy/metro1-hcmc-site) · [Research-Data-Aggregato](https://github.com/truong-nhat-duy/Research-Data-Aggregato).
 
 ---
-
-<div align="center">
 
 ## 🔬 Current Research
 
 <table style="table-layout:fixed;width:100%">
   <tr>
-    <th width="30%">Study & Artifacts</th>
-    <th width="44%">Research Question & Data</th>
-    <th width="26%">Identification Design & Status</th>
+    <th align="left" width="30%">Study & Artifacts</th>
+    <th align="left" width="44%">Research Question & Data</th>
+    <th align="left" width="26%">Identification Design & Status</th>
   </tr>
   <tr>
-    <td>
+    <td align="left" valign="top">
       <b>Vietnam's VAT Cut and Firm Performance</b><br/>
       <i>Master's Thesis, UEH (2026)</i><br/><br/>
-      <a href="https://truong-nhat-duy.github.io/vat-reduction-impact-post-covid19-vietnam-web/"><img src="https://img.shields.io/badge/Website_%26_Full_Text-black?style=flat-square&logo=githubpages" alt="Website"></a><br/>
+      <a href="https://truong-nhat-duy.github.io/vat-reduction-impact-post-covid19-vietnam-web/"><img src="https://img.shields.io/badge/Website_%26_Full_Text-black?style=flat-square&logo=github&logoColor=white" alt="Website"></a><br/>
       <img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/vat-reduction-impact-post-covid19-vietnam-web?style=flat-square&labelColor=black"/>
-      <img src="https://img.shields.io/badge/Thesis_Repo-Private-22272e?style=flat-square&logo=github" alt="Private">
+      <img src="https://img.shields.io/badge/Thesis_Repo-Private-22272e?style=flat-square&logo=github&logoColor=white" alt="Private">
     </td>
-    <td>
-      <b>Question:</b> How did the 2022–2024 reduction of the VAT rate from 10% to 8% relate to firm revenue, profit, survival and employment?<br/>
+    <td align="left" valign="top">
+      <b>Question:</b> How did the 2022–2024 reduction of the VAT rate from 10% to 8% relate to firm revenue, profit, survival and employment?<br/><br/>
       <b>Data:</b> Vietnam Enterprise Survey (VES) firm panel, 2018–2024 <i>(restricted; not distributed)</i>.
     </td>
-    <td>
+    <td align="left" valign="top">
       <b>Design:</b> TWFE difference-in-differences, event study, Synthetic DiD, PSM-DiD, DDD and survival analysis, with placebo and heterogeneity checks.<br/><br/>
-      <img src="https://img.shields.io/badge/TWFE_DiD-black?style=flat-square"> <img src="https://img.shields.io/badge/Synthetic_DiD-black?style=flat-square"> <img src="https://img.shields.io/badge/PSM--DiD-black?style=flat-square"><br/>
+      <img src="https://img.shields.io/badge/TWFE_DiD-black?style=flat-square"> <img src="https://img.shields.io/badge/Synthetic_DiD-black?style=flat-square"> <img src="https://img.shields.io/badge/PSM--DiD-black?style=flat-square"><br/><br/>
       <b>Status:</b> Working draft; some estimates are being re-verified.
     </td>
   </tr>
   <tr>
-    <td>
+    <td align="left" valign="top">
       <b>Vietnam VAT Stimulus and Economic Complexity</b><br/>
       <i>Replication Package & Manuscript</i><br/><br/>
-      <a href="https://github.com/truong-nhat-duy/vietnam-vat-stimulus-complexity"><img src="https://img.shields.io/badge/Replication_Repo-black?style=flat-square&logo=github" alt="Repo"></a><br/>
+      <a href="https://github.com/truong-nhat-duy/vietnam-vat-stimulus-complexity"><img src="https://img.shields.io/badge/Replication_Repo-black?style=flat-square&logo=github&logoColor=white" alt="Repo"></a><br/>
       <img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/vietnam-vat-stimulus-complexity?style=flat-square&labelColor=black"/>
     </td>
-    <td>
-      <b>Question:</b> How does product sophistication moderate firm-level responses to Vietnam's 2022–2025 VAT reduction (10% to 8%)?<br/>
+    <td align="left" valign="top">
+      <b>Question:</b> How does product sophistication moderate firm-level responses to Vietnam's 2022–2025 VAT reduction (10% to 8%)?<br/><br/>
       <b>Data:</b> Firm panel integrated with Harvard Growth Lab Product Complexity Index (PCI).
     </td>
-    <td>
+    <td align="left" valign="top">
       <b>Design:</b> <code>PyFixest</code> (TWFE DiD, Event Study, Triple-Diff with Harvard Atlas PCI) and <code>EconML</code> CausalForestDML.<br/><br/>
-      <img src="https://img.shields.io/badge/PyFixest-black?style=flat-square"> <img src="https://img.shields.io/badge/Triple--Diff-black?style=flat-square"> <img src="https://img.shields.io/badge/CausalForestDML-black?style=flat-square"><br/>
+      <img src="https://img.shields.io/badge/PyFixest-black?style=flat-square"> <img src="https://img.shields.io/badge/Triple--Diff-black?style=flat-square"> <img src="https://img.shields.io/badge/CausalForestDML-black?style=flat-square"><br/><br/>
       <b>Status:</b> Reproducible package & LaTeX manuscript.
     </td>
   </tr>
   <tr>
-    <td>
+    <td align="left" valign="top">
       <b>Metro Line 1 and Housing Asking Prices, Ho Chi Minh City</b><br/>
       <i>MPP Thesis, Fulbright</i><br/><br/>
-      <a href="https://truong-nhat-duy.github.io/metro1-hcmc-site/"><img src="https://img.shields.io/badge/Interactive_Site-black?style=flat-square&logo=githubpages" alt="Site"></a><br/>
+      <a href="https://truong-nhat-duy.github.io/metro1-hcmc-site/"><img src="https://img.shields.io/badge/Interactive_Site-black?style=flat-square&logo=github&logoColor=white" alt="Site"></a><br/>
       <img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/metro1-hcmc-site?style=flat-square&labelColor=black"/>
-      <img src="https://img.shields.io/badge/TOD--LVC_Repo-Private-22272e?style=flat-square&logo=github" alt="Private">
+      <img src="https://img.shields.io/badge/TOD--LVC_Repo-Private-22272e?style=flat-square&logo=github&logoColor=white" alt="Private">
     </td>
-    <td>
-      <b>Question:</b> How do asking prices vary with access to a station, and what does that imply for land value capture (LVC) design under TOD?<br/>
+    <td align="left" valign="top">
+      <b>Question:</b> How do asking prices vary with access to a station, and what does that imply for land value capture (LVC) design under TOD?<br/><br/>
       <b>Data:</b> Online asking prices after the line opened (22 December 2024), not transaction prices.
     </td>
-    <td>
+    <td align="left" valign="top">
       <b>Design:</b> Hedonic models with location fixed effects, spatial models and matching (<code>Python</code> & <code>R</code>). Results are conditional differences, not causal effects of the Metro.<br/><br/>
-      <img src="https://img.shields.io/badge/Hedonic_FE-black?style=flat-square"> <img src="https://img.shields.io/badge/Spatial_Models-black?style=flat-square"> <img src="https://img.shields.io/badge/Matching-black?style=flat-square"><br/>
+      <img src="https://img.shields.io/badge/Hedonic_FE-black?style=flat-square"> <img src="https://img.shields.io/badge/Spatial_Models-black?style=flat-square"> <img src="https://img.shields.io/badge/Matching-black?style=flat-square"><br/><br/>
       <b>Status:</b> In progress.
     </td>
   </tr>
   <tr>
-    <td>
+    <td align="left" valign="top">
       <b>Why Subsidised Aquaculture Insurance Does Not Reach Farmers, Mekong Delta</b><br/><br/>
-      <a href="https://github.com/truong-nhat-duy/subsidised-aquaculture-insurance-mekong-delta"><img src="https://img.shields.io/badge/Repository-black?style=flat-square&logo=github" alt="Repo"></a>
-      <a href="https://truong-nhat-duy.github.io/subsidised-aquaculture-insurance-mekong-delta/"><img src="https://img.shields.io/badge/Website-black?style=flat-square&logo=githubpages" alt="Website"></a><br/>
+      <a href="https://github.com/truong-nhat-duy/subsidised-aquaculture-insurance-mekong-delta"><img src="https://img.shields.io/badge/Repository-black?style=flat-square&logo=github&logoColor=white" alt="Repo"></a>
+      <a href="https://truong-nhat-duy.github.io/subsidised-aquaculture-insurance-mekong-delta/"><img src="https://img.shields.io/badge/Website-black?style=flat-square&logo=github&logoColor=white" alt="Website"></a><br/>
       <img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/subsidised-aquaculture-insurance-mekong-delta?style=flat-square&labelColor=black"/>
     </td>
-    <td>
-      <b>Question:</b> Why does premium-subsidised insurance for shrimp and pangasius barely reach farmers, and would hazard-based triggers and risk-based pricing do better?<br/>
+    <td align="left" valign="top">
+      <b>Question:</b> Why does premium-subsidised insurance for shrimp and pangasius barely reach farmers, and would hazard-based triggers and risk-based pricing do better?<br/><br/>
       <b>Data:</b> VHLSS 2002–2024 <i>(restricted)</i> with public climate and hazard layers (ERA5, IBTrACS, CHIRPS/SPEI).
     </td>
-    <td>
+    <td align="left" valign="top">
       <b>Design:</b> Synthetic DiD; ROC/AUC analysis of basis risk for candidate index triggers.<br/><br/>
-      <img src="https://img.shields.io/badge/Synthetic_DiD-black?style=flat-square"> <img src="https://img.shields.io/badge/ROC%2FAUC-black?style=flat-square"> <img src="https://img.shields.io/badge/Index_Insurance-black?style=flat-square"><br/>
+      <img src="https://img.shields.io/badge/Synthetic_DiD-black?style=flat-square"> <img src="https://img.shields.io/badge/ROC%2FAUC-black?style=flat-square"> <img src="https://img.shields.io/badge/Index_Insurance-black?style=flat-square"><br/><br/>
       <b>Status:</b> Working paper v0.1 (November 2026).
     </td>
   </tr>
   <tr>
-    <td>
+    <td align="left" valign="top">
       <b>Vietnam Competitiveness Atlas, 2015–2024</b><br/><br/>
-      <a href="https://truong-nhat-duy.github.io/vn-competitiveness-atlas/"><img src="https://img.shields.io/badge/Dashboard-black?style=flat-square&logo=githubpages" alt="Dashboard"></a>
-      <a href="https://truong-nhat-duy.github.io/vn-competitiveness-atlas/paper.html"><img src="https://img.shields.io/badge/Paper-black?style=flat-square&logo=googlescholar" alt="Paper"></a>
-      <a href="https://github.com/truong-nhat-duy/vn-competitiveness-atlas"><img src="https://img.shields.io/badge/Repo-black?style=flat-square&logo=github" alt="Repo"></a><br/>
+      <a href="https://truong-nhat-duy.github.io/vn-competitiveness-atlas/"><img src="https://img.shields.io/badge/Dashboard-black?style=flat-square&logo=github&logoColor=white" alt="Dashboard"></a>
+      <a href="https://truong-nhat-duy.github.io/vn-competitiveness-atlas/paper.html"><img src="https://img.shields.io/badge/Paper-black?style=flat-square&logo=googlescholar&logoColor=white" alt="Paper"></a>
+      <a href="https://github.com/truong-nhat-duy/vn-competitiveness-atlas"><img src="https://img.shields.io/badge/Repo-black?style=flat-square&logo=github&logoColor=white" alt="Repo"></a><br/>
       <img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/vn-competitiveness-atlas?style=flat-square&labelColor=black"/>
     </td>
-    <td>
-      <b>Question:</b> Which products that Vietnam does not yet export competitively are most likely to become competitive, and what predicts the transition?<br/>
+    <td align="left" valign="top">
+      <b>Question:</b> Which products that Vietnam does not yet export competitively are most likely to become competitive, and what predicts the transition?<br/><br/>
       <b>Data:</b> Harvard Growth Lab Trade Atlas, Vietnam Enterprise Survey (VES) aggregates, VietFin financial data, World Bank WDI/WGI.
     </td>
-    <td>
+    <td align="left" valign="top">
       <b>Design:</b> Two-way fixed effects linear probability models and machine-learning prediction. Estimates are conditional associations.<br/><br/>
-      <img src="https://img.shields.io/badge/Two--Way_FE_LPM-black?style=flat-square"> <img src="https://img.shields.io/badge/ML_Prediction-black?style=flat-square"><br/>
+      <img src="https://img.shields.io/badge/Two--Way_FE_LPM-black?style=flat-square"> <img src="https://img.shields.io/badge/ML_Prediction-black?style=flat-square"><br/><br/>
       <b>Status:</b> Working paper & interactive dashboard.
     </td>
   </tr>
@@ -147,56 +146,56 @@ I study how public policy changes outcomes for firms and households in Vietnam. 
 
 <table style="table-layout:fixed;width:100%">
   <tr>
-    <th width="16%">Period</th>
-    <th width="34%">Project</th>
-    <th width="34%">Design & Data</th>
-    <th width="16%">Status & Stars</th>
+    <th align="left" width="16%">Period</th>
+    <th align="left" width="32%">Project</th>
+    <th align="left" width="36%">Design & Data</th>
+    <th align="left" width="16%">Status & Stars</th>
   </tr>
   <tr>
-    <td><code>Dec 2025 – Apr 2026</code></td>
-    <td><a href="https://github.com/truong-nhat-duy/housing-credit-constraints-low-income-households-vietnam"><b>Housing Credit Constraints of Low-Income Urban Households</b></a></td>
-    <td>
-      Credit-policy gap ("missing middle") and housing cost burden in Vietnam: <b>Heckman selection models</b> in <code>Stata</code>, <code>LaTeX</code> manuscript.<br/>
+    <td align="left" valign="top"><code>Dec 2025 – Apr 2026</code></td>
+    <td align="left" valign="top"><a href="https://github.com/truong-nhat-duy/housing-credit-constraints-low-income-households-vietnam"><b>Housing Credit Constraints of Low-Income Urban Households</b></a></td>
+    <td align="left" valign="top">
+      Credit-policy gap ("missing middle") and housing cost burden in Vietnam: <b>Heckman selection models</b> in <code>Stata</code>, <code>LaTeX</code> manuscript.<br/><br/>
       <img src="https://img.shields.io/badge/Heckman_Selection-black?style=flat-square"> <img src="https://img.shields.io/badge/Stata-black?style=flat-square">
     </td>
-    <td>
-      Thesis proposal and draft<br/>
+    <td align="left" valign="top">
+      Thesis proposal and draft<br/><br/>
       <img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/housing-credit-constraints-low-income-households-vietnam?style=flat-square&labelColor=black"/>
     </td>
   </tr>
   <tr>
-    <td><code>Dec 2025 – Mar 2026</code></td>
-    <td><a href="https://github.com/truong-nhat-duy/health-insurance-out-of-pocket-spending-vietnam"><b>Health Insurance and Out-of-Pocket Spending</b></a></td>
-    <td>
-      Causal and distributional impacts in Vietnam and Thailand (<b>VHLSS 2024 & TVSEP</b>): <b>IV-2SLS, quantile regression, PSM, and TWFE</b> models in <code>Stata</code>/<code>LaTeX</code>.<br/>
+    <td align="left" valign="top"><code>Dec 2025 – Mar 2026</code></td>
+    <td align="left" valign="top"><a href="https://github.com/truong-nhat-duy/health-insurance-out-of-pocket-spending-vietnam"><b>Health Insurance and Out-of-Pocket Spending</b></a></td>
+    <td align="left" valign="top">
+      Causal and distributional impacts in Vietnam and Thailand (<b>VHLSS 2024 & TVSEP</b>): <b>IV-2SLS, quantile regression, PSM, and TWFE</b> models in <code>Stata</code>/<code>LaTeX</code>.<br/><br/>
       <img src="https://img.shields.io/badge/IV--2SLS-black?style=flat-square"> <img src="https://img.shields.io/badge/VHLSS_%26_TVSEP-black?style=flat-square">
     </td>
-    <td>
-      Group course project (4 authors)<br/>
+    <td align="left" valign="top">
+      Group course project (4 authors)<br/><br/>
       <img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/health-insurance-out-of-pocket-spending-vietnam?style=flat-square&labelColor=black"/>
     </td>
   </tr>
   <tr>
-    <td><code>Oct – Dec 2025</code></td>
-    <td><a href="https://github.com/truong-nhat-duy/residential-electricity-demand-qaids-tou-vietnam"><b>Residential Electricity Demand with Time-of-Use Pricing</b></a></td>
-    <td>
-      Extended <b>QAIDS</b> demand system and time-of-use (TOU) tariff variation (<b>VHLSS 2022</b>): <code>Stata</code> code, <code>LaTeX</code> paper, figures.<br/>
+    <td align="left" valign="top"><code>Oct – Dec 2025</code></td>
+    <td align="left" valign="top"><a href="https://github.com/truong-nhat-duy/residential-electricity-demand-qaids-tou-vietnam"><b>Residential Electricity Demand with Time-of-Use Pricing</b></a></td>
+    <td align="left" valign="top">
+      Extended <b>QAIDS</b> demand system and time-of-use (TOU) tariff variation (<b>VHLSS 2022</b>): <code>Stata</code> code, <code>LaTeX</code> paper, figures.<br/><br/>
       <img src="https://img.shields.io/badge/QAIDS-black?style=flat-square"> <img src="https://img.shields.io/badge/VHLSS_2022-black?style=flat-square">
     </td>
-    <td>
-      Course project<br/>
+    <td align="left" valign="top">
+      Course project<br/><br/>
       <img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/residential-electricity-demand-qaids-tou-vietnam?style=flat-square&labelColor=black"/>
     </td>
   </tr>
   <tr>
-    <td><code>Sep 2025 – Present</code></td>
-    <td><b>Housing Affordability in Ho Chi Minh City</b></td>
-    <td>
-      Research proposal, econometric code and listing-data pipeline <i>(collaborative project with Dr. Huynh The Du)</i>.<br/>
-      <img src="https://img.shields.io/badge/Urban_Economics-black?style=flat-square"> <img src="https://img.shields.io/badge/Jupyter-black?style=flat-square&logo=jupyter">
+    <td align="left" valign="top"><code>Sep 2025 – Present</code></td>
+    <td align="left" valign="top"><b>Housing Affordability in Ho Chi Minh City</b></td>
+    <td align="left" valign="top">
+      Research proposal, econometric code and listing-data pipeline <i>(collaborative project with Dr. Huynh The Du)</i>.<br/><br/>
+      <img src="https://img.shields.io/badge/Urban_Economics-black?style=flat-square"> <img src="https://img.shields.io/badge/Jupyter-black?style=flat-square&logo=jupyter&logoColor=white">
     </td>
-    <td>
-      Ongoing; repository private<br/>
+    <td align="left" valign="top">
+      Ongoing; repository private<br/><br/>
       <img src="https://img.shields.io/badge/Private-black?style=flat-square"/>
     </td>
   </tr>
@@ -208,32 +207,32 @@ I study how public policy changes outcomes for firms and households in Vietnam. 
 
 <table style="table-layout:fixed;width:100%">
   <tr>
-    <th width="34%">Repository</th>
-    <th width="12%">Stars</th>
-    <th width="54%">Description & Stack</th>
+    <th align="left" width="34%">Repository</th>
+    <th align="center" width="12%">Stars</th>
+    <th align="left" width="54%">Description & Stack</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/truong-nhat-duy/vietfin-analytics"><b>VietFin Analytics</b></a> <i>(Public Template)</i></td>
-    <td><img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/vietfin-analytics?style=flat-square&labelColor=black"/></td>
-    <td>
-      An end-to-end Modern Data Stack (MDS) Python pipeline that collects, standardises and analyses financial statements of companies listed in Vietnam (<code>DuckDB</code>). <i>In development.</i><br/>
-      <img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python"> <img src="https://img.shields.io/badge/DuckDB-black?style=flat-square&logo=duckdb"> <img src="https://img.shields.io/badge/SQL-black?style=flat-square&logo=postgresql">
+    <td align="left" valign="top"><a href="https://github.com/truong-nhat-duy/vietfin-analytics"><b>VietFin Analytics</b></a> <i>(Public Template)</i></td>
+    <td align="center" valign="top"><img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/vietfin-analytics?style=flat-square&labelColor=black"/></td>
+    <td align="left" valign="top">
+      An end-to-end Modern Data Stack (MDS) Python pipeline that collects, standardises and analyses financial statements of companies listed in Vietnam (<code>DuckDB</code>). <i>In development.</i><br/><br/>
+      <img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/DuckDB-black?style=flat-square&logo=duckdb&logoColor=white"> <img src="https://img.shields.io/badge/SQL-black?style=flat-square&logo=postgresql&logoColor=white">
     </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/truong-nhat-duy/Research-Data-Aggregato"><b>Research-Data-Aggregato</b></a></td>
-    <td><img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/Research-Data-Aggregato?style=flat-square&labelColor=black"/></td>
-    <td>
-      An open archive of economic research data, structured literature summaries and nascent ideas built on intellectual humility.<br/>
+    <td align="left" valign="top"><a href="https://github.com/truong-nhat-duy/Research-Data-Aggregato"><b>Research-Data-Aggregato</b></a></td>
+    <td align="center" valign="top"><img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/Research-Data-Aggregato?style=flat-square&labelColor=black"/></td>
+    <td align="left" valign="top">
+      An open archive of economic research data, structured literature summaries and nascent ideas built on intellectual humility.<br/><br/>
       <img src="https://img.shields.io/badge/Open_Archive-black?style=flat-square"> <img src="https://img.shields.io/badge/MIT_License-black?style=flat-square">
     </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/truong-nhat-duy/academic-research-skills"><b>Academic Research Skills</b></a> &<br/><b>Research Output Suite</b> <i>(Private)</i></td>
-    <td><img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/academic-research-skills?style=flat-square&labelColor=black"/></td>
-    <td>
-      AI-assisted research skills (Claude Code & Antigravity) for reproducible bilingual (<code>VI/EN</code>) theses, journal manuscripts, policy briefs, slides and research websites.<br/>
-      <img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python"> <img src="https://img.shields.io/badge/TeX-black?style=flat-square&logo=latex"> <img src="https://img.shields.io/badge/Reproducible_Research-black?style=flat-square">
+    <td align="left" valign="top"><a href="https://github.com/truong-nhat-duy/academic-research-skills"><b>Academic Research Skills</b></a> &<br/><b>Research Output Suite</b> <i>(Private)</i></td>
+    <td align="center" valign="top"><img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/academic-research-skills?style=flat-square&labelColor=black"/></td>
+    <td align="left" valign="top">
+      AI-assisted research skills (Claude Code & Antigravity) for reproducible bilingual (<code>VI/EN</code>) theses, journal manuscripts, policy briefs, slides and research websites.<br/><br/>
+      <img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/TeX-black?style=flat-square&logo=latex&logoColor=white"> <img src="https://img.shields.io/badge/Reproducible_Research-black?style=flat-square">
     </td>
   </tr>
 </table>
@@ -244,34 +243,34 @@ I study how public policy changes outcomes for firms and households in Vietnam. 
 
 <table style="table-layout:fixed;width:100%">
   <tr>
-    <th width="28%">Category</th>
-    <th width="72%">Details</th>
+    <th align="left" width="28%">Category</th>
+    <th align="left" width="72%">Details</th>
   </tr>
   <tr>
-    <td><b>Methods Used in Projects</b></td>
-    <td>
-      Difference-in-Differences (TWFE, DDD, PSM-DiD) and Event Studies · Synthetic DiD · Matching · Panel Fixed Effects · IV-2SLS · Quantile Regression · Selection Models (Heckman) · Demand Systems (QAIDS) · Survival Analysis · Spatial Econometrics · Machine Learning for Prediction & Causal ML (<code>EconML</code> CausalForestDML, <code>PyFixest</code>)
+    <td align="left" valign="top"><b>Methods Used in Projects</b></td>
+    <td align="left" valign="top">
+      Difference-in-Differences (TWFE, DDD, PSM-DiD) and Event Studies &middot; Synthetic DiD &middot; Matching &middot; Panel Fixed Effects &middot; IV-2SLS &middot; Quantile Regression &middot; Selection Models (Heckman) &middot; Demand Systems (QAIDS) &middot; Survival Analysis &middot; Spatial Econometrics &middot; Machine Learning for Prediction & Causal ML (<code>EconML</code> CausalForestDML, <code>PyFixest</code>)
     </td>
   </tr>
   <tr>
-    <td><b>Software & Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Stata-black?style=flat-square"> <img src="https://img.shields.io/badge/R-black?style=flat-square&logo=r"> <img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python"> <img src="https://img.shields.io/badge/SQL-black?style=flat-square"> <img src="https://img.shields.io/badge/DuckDB-black?style=flat-square&logo=duckdb"> <img src="https://img.shields.io/badge/LaTeX-black?style=flat-square&logo=latex"><br/>
+    <td align="left" valign="top"><b>Software & Languages</b></td>
+    <td align="left" valign="top">
+      <img src="https://img.shields.io/badge/Stata-black?style=flat-square"> <img src="https://img.shields.io/badge/R-black?style=flat-square&logo=r&logoColor=white"> <img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/SQL-black?style=flat-square"> <img src="https://img.shields.io/badge/DuckDB-black?style=flat-square&logo=duckdb&logoColor=white"> <img src="https://img.shields.io/badge/LaTeX-black?style=flat-square&logo=latex&logoColor=white"><br/><br/>
       <b>Languages:</b> Vietnamese (native), English (professional working proficiency)
     </td>
   </tr>
   <tr>
-    <td><b>Education</b></td>
-    <td>
-      • <b>Master of Public Policy</b>, Fulbright University Vietnam, 2025–2027<br/>
-      • <b>Master in Development Economics</b>, University of Economics Ho Chi Minh City (UEH), 2025–2026<br/>
-      • <b>B.A. Economics (Development Economics)</b> and <b>B.A. Finance and Banking</b>, UEH
+    <td align="left" valign="top"><b>Education</b></td>
+    <td align="left" valign="top">
+      &bull; <b>Master of Public Policy</b>, Fulbright University Vietnam, 2025–2027<br/>
+      &bull; <b>Master in Development Economics</b>, University of Economics Ho Chi Minh City (UEH), 2025–2026<br/>
+      &bull; <b>B.A. Economics (Development Economics)</b> and <b>B.A. Finance and Banking</b>, UEH
     </td>
   </tr>
 </table>
 
-</div>
-
 ---
+
+💡 **Collaboration & Correspondence:** Open to academic collaboration on empirical policy evaluation, applied econometrics, and financial data pipelines — reach out via [LinkedIn](https://linkedin.com/in/truongnhatduy) or [Email](mailto:truongnhatduy@gmail.com).
 
 <sub>All projects are work in progress and not peer reviewed unless stated. Survey microdata (VHLSS, TVSEP, VES) are not distributed in these repositories; see each README for data access.</sub>
