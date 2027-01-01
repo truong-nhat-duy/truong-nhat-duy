@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "Truong Nhat Duy — Applied Economist & Empirical Policy Research Portfolio"
+message: "If you reference this research profile or its portfolio of empirical policy studies in Vietnam, please cite it using the metadata below."
+type: software
+version: "1.0.0"
+date-released: "2027-01-01"
+url: "https://truong-nhat-duy.github.io/truong-nhat-duy/"
+repository-code: "https://github.com/truong-nhat-duy/truong-nhat-duy"
+
+authors:
+  - family-names: "Truong"
+    given-names: "Nhat Duy"
+    orcid: "https://orcid.org/0009-0008-0095-7052"
+    email: "truongnhatduy@gmail.com"
+    affiliation: "Fulbright University Vietnam; University of Economics Ho Chi Minh City (UEH)"
+    city: "Ho Chi Minh City"
+    country: "VN"
+
+identifiers:
+  - type: other
+    value: "PWF-9856-2026"
+    description: "Web of Science ResearcherID"
+
+abstract: >-
+  Academic portfolio and research repository of Truong Nhat Duy, an applied
+  economist focusing on empirical policy evaluation, causal inference, credit
+  risk, urban housing and transit-oriented development (TOD), fiscal stimulus,
+  and reproducible financial data pipelines in Vietnam.
+
+keywords:
+  - applied-econometrics
+  - causal-inference
+  - public-policy
+  - development-economics
+  - vietnam
+  - urban-economics
+  - credit-risk
+  - reproducible-research
