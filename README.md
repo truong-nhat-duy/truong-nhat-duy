@@ -2,7 +2,7 @@
   <img src="docs/images/banner.svg" width="100%" alt="Truong Nhat Duy - Applied Economist">
   <br/>
   <a href="https://github.com/truong-nhat-duy">
-    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2200&pause=100&multiline=true&center=true&width=720&height=85&lines=Truong+Nhat+Duy;Applied+Economist+%C2%B7+Public+Policy+%C2%B7+Development+Economics;Empirical+Policy+Evaluation+in+Vietnam+%7C+Causal+Inference+%7C+Credit+Risk" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2200&pause=100&multiline=true&center=true&width=720&height=82&lines=Truong+Nhat+Duy;Applied+Economist+%C2%B7+Public+Policy+%C2%B7+Development+Economics;Empirical+Policy+Evaluation+in+Vietnam+%7C+Causal+Inference+%7C+Credit+Risk" alt="Typing SVG" />
   </a>
   <br/>
 
@@ -19,26 +19,31 @@
     <img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email">
   </a>
   <img src="https://img.shields.io/badge/Location-Ho_Chi_Minh_City%2C_Vietnam-22272e?style=flat-square&logo=googlemaps&logoColor=white" alt="Location">
-
-  <br/><br/>
-
-  <a href="https://github.com/truong-nhat-duy">
-    <img src="https://github-stats-alpha.vercel.app/api?username=truong-nhat-duy&cc=22272e&tc=37BCF6&ic=fff&bc=0000" alt="GitHub Stats">
-  </a>
 </p>
 
 ---
 
 ## 👤 About
 
-I study how public policy changes outcomes for firms and households in Vietnam. I am completing a **Master of Public Policy** at [Fulbright University Vietnam](https://fulbright.edu.vn) and a **Master in Development Economics** at the [University of Economics Ho Chi Minh City (UEH)](https://www.ueh.edu.vn). Before research, I worked for about eleven years in Vietnamese banking as a **credit analyst and relationship manager**, which is where my interest in information asymmetry, borrower screening and credit access comes from.
+I study how public policy changes outcomes for firms and households in Vietnam. I am completing a **Master of Public Policy** at [Fulbright University Vietnam](https://fulbright.edu.vn) and a **Master in Development Economics** at the [University of Economics Ho Chi Minh City (UEH)](https://www.ueh.edu.vn). Before research, I worked for about eleven years in Vietnamese commercial banking as a **credit analyst and relationship manager**, which is where my interest in information asymmetry, borrower screening, and credit access comes from.
 
 > *I state the estimand first, use the simplest design that identifies it, and say plainly when the data support only a conditional association.*
 
-- 💼 **Banking & Credit Underwriting:** ~11 years in Vietnamese commercial banking (credit analysis, borrower screening, corporate risk assessment).
-- 🎓 **Empirical Policy Evaluation:** Taxation, household finance, urban housing & transport (TOD & land value capture), climate/agricultural risk, and economic complexity.
-- 💻 **Reproducible Research & Data Stack:** Building automated financial pipelines (`Python` · `DuckDB`) and bilingual (`VI/EN`) empirical replication workflows (`Stata` · `R` · `Python` · `LaTeX`).
-- 📌 **Featured Repositories:** [VietFin Analytics](https://github.com/truong-nhat-duy/vietfin-analytics) · [VAT Stimulus & Complexity](https://github.com/truong-nhat-duy/vietnam-vat-stimulus-complexity) · [Aquaculture Insurance (Mekong Delta)](https://github.com/truong-nhat-duy/subsidised-aquaculture-insurance-mekong-delta) · [Vietnam Competitiveness Atlas](https://github.com/truong-nhat-duy/vn-competitiveness-atlas) · [Metro Line 1 HCMC](https://github.com/truong-nhat-duy/metro1-hcmc-site) · [Vietnam Housing Affordability GIS](https://truong-nhat-duy.github.io/vietnam-urban-housing-affordability/) · [Research-Data-Aggregato](https://github.com/truong-nhat-duy/Research-Data-Aggregato).
+* 💼 **Banking & Credit Underwriting:** ~11 years in Vietnamese commercial banking (credit analysis, borrower screening, corporate risk assessment).
+* 🎓 **Empirical Policy Evaluation:** Fiscal policy & taxation, household finance, urban housing & mass transit (TOD & land value capture), climate/agricultural risk, and economic complexity.
+* 💻 **Reproducible Research & Data Stack:** Building automated financial pipelines (`Python` · `DuckDB`) and bilingual (`VI/EN`) empirical replication workflows (`Stata` · `R` · `Python` · `LaTeX`).
+* 📌 **Featured Repositories:** [VietFin Analytics](https://github.com/truong-nhat-duy/vietfin-analytics) · [VAT Stimulus & Complexity](https://github.com/truong-nhat-duy/vietnam-vat-stimulus-complexity) · [Aquaculture Insurance (Mekong Delta)](https://github.com/truong-nhat-duy/subsidised-aquaculture-insurance-mekong-delta) · [Vietnam Competitiveness Atlas](https://github.com/truong-nhat-duy/vn-competitiveness-atlas) · [Metro Line 1 HCMC](https://github.com/truong-nhat-duy/metro1-hcmc-site) · [Vietnam Housing Affordability GIS](https://truong-nhat-duy.github.io/vietnam-urban-housing-affordability/) · [Research-Data-Aggregato](https://github.com/truong-nhat-duy/Research-Data-Aggregato).
+
+---
+
+## 🧭 Research Agenda & Policy Domains
+
+| Domain | Core Policy & Economic Questions | Primary Identification & Data |
+| :--- | :--- | :--- |
+| **1. Fiscal Policy & Firm Dynamics** | How do temporary VAT cuts (10% $\rightarrow$ 8%) affect firm revenue, profitability, survival, and employment across product complexity tiers? | TWFE DiD, Event Study, Synthetic DiD, PSM-DiD, Triple-Diff, CausalForestDML (`VES 2018–2024` & `Harvard PCI`) |
+| **2. Urban Economics, Housing & TOD** | How do informal self-provision, street/Metro upgrading, and mortgage underwriting hurdles shape urban land capitalization and housing affordability? | Spatial Probit, Hedonic FE, Time-Dummy HPI, Standardized PIR (`40–120 m²`), Credit-Adjusted HAI (`HCMC` & `34 Provinces`) |
+| **3. Household Finance & Risk Protection** | Why does subsidised aquaculture insurance miss Mekong Delta farmers, and how does health insurance cushion out-of-pocket medical shocks? | Synthetic DiD, ROC/AUC Basis Risk, IV-2SLS, Heckman Selection, Quantile Regression (`VHLSS` & `TVSEP`) |
+| **4. Structural Transformation & Trade** | Which unexploited export products are most likely to become globally competitive in Vietnam, and what firm/institutional factors predict transitions? | Two-Way FE Linear Probability Models & Machine Learning Prediction (`Harvard Trade Atlas`, `VES`, `VietFin`) |
 
 ---
 
