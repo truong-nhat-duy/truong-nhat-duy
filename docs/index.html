@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Truong Nhat Duy — Applied Economist &amp; Empirical Policy Researcher</title>
+  <meta name="description" content="Academic portfolio of Truong Nhat Duy — Applied Economist focusing on empirical policy evaluation, causal inference, urban & housing economics, credit risk, and reproducible data pipelines in Vietnam." />
+  <meta name="author" content="Truong Nhat Duy" />
+
+  <!-- Open Graph & Academic Metadata -->
+  <meta property="og:title" content="Truong Nhat Duy — Applied Economist" />
+  <meta property="og:description" content="Empirical Policy Evaluation in Vietnam | Causal Inference | Urban & Housing Economics | Credit Risk" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://truong-nhat-duy.github.io/truong-nhat-duy/" />
+
+  <!-- Google Fonts: Editorial Serif + UI Sans + Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-page: #fafaf9;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f4f4f2;
+      --bg-accent-soft: #eff6ff;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --accent-navy: #1e3a8a;
+      --accent-blue: #1d4ed8;
+      --accent-teal: #0f766e;
+      --border-light: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.06);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --max-width: 1000px;
+      --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent-blue);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    a:hover {
+      color: var(--accent-navy);
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.84em;
+      background: var(--bg-subtle);
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      color: var(--text-primary);
+    }
+
+    /* Sticky Top Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 250, 249, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .topbar-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.18rem;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+      text-decoration: none !important;
+    }
+
+    .nav-group {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-navy);
+      text-decoration: none;
+    }
+
+    .cv-btn {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.36rem 0.75rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--accent-navy);
+      background: var(--bg-surface);
+      color: var(--accent-navy);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .cv-btn:hover {
+      background: var(--accent-navy);
+      color: #ffffff;
+    }
+
+    /* Main Layout */
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-top: 4px solid var(--accent-navy);
+      border-radius: var(--radius-md);
+      padding: 2.25rem 2.5rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 2.75rem;
+    }
+
+    .hero-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-teal);
+      font-weight: 500;
+      margin-bottom: 0.45rem;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: 2.45rem;
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1.04rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-bottom: 1.15rem;
+    }
+
+    .id-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.45rem;
+    }
+
+    .id-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.32rem 0.72rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: 999px;
+      text-decoration: none !important;
+      transition: all 0.15s ease;
+    }
+
+    .id-chip:hover {
+      background: var(--bg-accent-soft);
+      border-color: #bfdbfe;
+      color: var(--accent-navy);
+    }
+
+    .id-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .epigraph {
+      border-left: 3px solid var(--accent-navy);
+      background: var(--bg-subtle);
+      padding: 0.85rem 1.15rem;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin-bottom: 1.35rem;
+    }
+
+    .bio-text {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .bio-highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.95rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid var(--border-light);
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+    }
+
+    .bio-highlights div strong {
+      color: var(--text-primary);
+      display: block;
+      margin-bottom: 0.15rem;
+    }
+
+    /* Section Headings */
+    section {
+      margin-bottom: 3rem;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-bottom: 1.5px solid var(--text-primary);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.45rem;
+    }
+
+    .section-header h2 {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+    }
+
+    .section-note {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Research Agenda Grid */
+    .agenda-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .agenda-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .agenda-num {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent-teal);
+      margin-bottom: 0.25rem;
+    }
+
+    .agenda-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.06rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      color: var(--text-primary);
+    }
+
+    .agenda-card p {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* Topic Filter Bar */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .filter-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.35rem 0.82rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent-navy);
+      color: var(--accent-navy);
+    }
+
+    .filter-btn.active {
+      background: var(--accent-navy);
+      border-color: var(--accent-navy);
+      color: #ffffff;
+    }
+
+    /* Research Paper Cards */
+    .paper-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+
+    .paper-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.45rem 1.65rem;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .paper-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-md);
+    }
+
+    .paper-card.hidden {
+      display: none;
+    }
+
+    .paper-meta-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .paper-venue {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent-teal);
+    }
+
+    .paper-status {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      padding: 0.18rem 0.55rem;
+      border-radius: 4px;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-light);
+    }
+
+    .paper-title {
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      font-weight: 700;
+      line-height: 1.32;
+      color: var(--text-primary);
+      margin-bottom: 0.55rem;
+    }
+
+    .paper-question {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.75rem;
+    }
+
+    .paper-question strong {
+      color: var(--text-primary);
+    }
+
+    .method-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .tag {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      padding: 0.18rem 0.52rem;
+      background: var(--bg-accent-soft);
+      color: var(--accent-navy);
+      border-radius: 4px;
+      border: 1px solid #dbeafe;
+    }
+
+    .paper-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.34rem 0.75rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      cursor: pointer;
+      text-decoration: none !important;
+      transition: all 0.15s ease;
+    }
+
+    .btn-link:hover {
+      background: var(--text-primary);
+      border-color: var(--text-primary);
+      color: #ffffff;
+    }
+
+    .btn-link.primary {
+      background: var(--accent-navy);
+      border-color: var(--accent-navy);
+      color: #ffffff;
+    }
+
+    .btn-link.primary:hover {
+      background: #172554;
+      border-color: #172554;
+    }
+
+    .btn-link.muted {
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+      cursor: default;
+    }
+
+    .btn-link.muted:hover {
+      background: var(--bg-subtle);
+      border-color: var(--border-strong);
+      color: var(--text-muted);
+    }
+
+    details.paper-details {
+      margin-top: 0.75rem;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      border-radius: var(--radius-sm);
+      padding: 0.65rem 0.9rem;
+    }
+
+    details.paper-details summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--accent-navy);
+      font-size: 0.82rem;
+      user-select: none;
+    }
+
+    details.paper-details p {
+      margin-top: 0.5rem;
+      line-height: 1.6;
+    }
+
+    /* Earlier Projects Compact List */
+    .compact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .compact-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.25rem;
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 1rem;
+      align-items: baseline;
+    }
+
+    .compact-period {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .compact-body h3 {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .compact-body p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* Tools Grid */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .tool-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.3rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tool-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+    }
+
+    .tool-card p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.9rem;
+    }
+
+    /* Two-Column Education & Methods */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .info-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.4rem 1.55rem;
+    }
+
+    .info-box h3 {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .edu-item {
+      margin-bottom: 0.9rem;
+    }
+
+    .edu-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .edu-degree {
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--text-primary);
+    }
+
+    .edu-inst {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .skill-group {
+      margin-bottom: 0.85rem;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .skill-group strong {
+      color: var(--text-primary);
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-light);
+      padding-top: 1.75rem;
+      margin-top: 2rem;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* Toast Notification */
+    #toast {
+      visibility: hidden;
+      min-width: 240px;
+      background-color: var(--text-primary);
+      color: #ffffff;
+      text-align: center;
+      border-radius: var(--radius-sm);
+      padding: 0.65rem 1rem;
+      position: fixed;
+      z-index: 999;
+      right: 1.5rem;
+      bottom: 1.5rem;
+      font-size: 0.84rem;
+      font-weight: 500;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+
+    #toast.show {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    @media (max-width: 760px) {
+      .hero {
+        padding: 1.5rem 1.35rem;
+      }
+      .hero h1 {
+        font-size: 1.9rem;
+      }
+      .compact-item {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+      }
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+      .topbar-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media print {
+      .topbar, .filter-bar, .paper-actions, #toast {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+        font-size: 11pt;
+      }
+      .container {
+        padding: 0;
+        max-width: 100%;
+      }
+      .hero, .paper-card, .tool-card, .info-box, .agenda-card {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">Truong Nhat Duy</a>
+      <div class="nav-group">
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#about">About</a>
+          <a href="#agenda">Agenda</a>
+          <a href="#research">Current Research</a>
+          <a href="#earlier">Earlier Work</a>
+          <a href="#tools">Data &amp; Tools</a>
+          <a href="#background">Education</a>
+        </nav>
+        <button class="cv-btn" onclick="window.print()" title="Print or save academic portfolio as PDF">Print / Save CV</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+
+    <!-- Hero / Academic Profile -->
+    <section id="about" class="hero">
+      <div class="hero-eyebrow">Applied Economist &middot; Public Policy &amp; Development Economics</div>
+      <h1>Truong Nhat Duy</h1>
+      <p class="hero-subtitle">Empirical Policy Evaluation in Vietnam &middot; Causal Inference &middot; Urban &amp; Housing Economics &middot; Credit Risk</p>
+
+      <div class="id-bar">
+        <a class="id-chip" href="https://orcid.org/0009-0008-0095-7052" target="_blank" rel="noopener">
+          <span class="id-dot" style="background:#a6ce39;"></span> ORCID: 0009-0008-0095-7052
+        </a>
+        <a class="id-chip" href="https://www.webofscience.com/wos/author/record/PWF-9856-2026" target="_blank" rel="noopener">
+          <span class="id-dot" style="background:#5e33bf;"></span> Web of Science: PWF-9856-2026
+        </a>
+        <a class="id-chip" href="https://github.com/truong-nhat-duy" target="_blank" rel="noopener">
+          <span class="id-dot" style="background:#0f172a;"></span> GitHub: @truong-nhat-duy
+        </a>
+        <a class="id-chip" href="https://linkedin.com/in/truongnhatduy" target="_blank" rel="noopener">
+          <span class="id-dot" style="background:#0a66c2;"></span> LinkedIn
+        </a>
+        <a class="id-chip" href="mailto:truongnhatduy@gmail.com">
+          <span class="id-dot" style="background:#d14836;"></span> truongnhatduy@gmail.com
+        </a>
+        <span class="id-chip">
+          <span class="id-dot" style="background:#0f766e;"></span> Ho Chi Minh City, Vietnam
+        </span>
+      </div>
+
+      <blockquote class="epigraph">
+        &ldquo;I state the estimand first, use the simplest design that identifies it, and say plainly when the data support only a conditional association.&rdquo;
+      </blockquote>
+
+      <p class="bio-text">
+        I study how public policy changes outcomes for firms and households in Vietnam. I am completing a
+        <strong>Master of Public Policy</strong> at <a href="https://fulbright.edu.vn" target="_blank" rel="noopener">Fulbright University Vietnam</a>
+        and a <strong>Master in Development Economics</strong> at the
+        <a href="https://www.ueh.edu.vn" target="_blank" rel="noopener">University of Economics Ho Chi Minh City (UEH)</a>.
+        Before academic research, I worked for approximately eleven years in Vietnamese commercial banking as a
+        <strong>credit analyst and relationship manager</strong>, which shapes my empirical focus on information asymmetry, borrower screening, and credit access.
+      </p>
+
+      <div class="bio-highlights">
+        <div>
+          <strong>Banking &amp; Credit Underwriting</strong>
+          ~11 years in Vietnamese commercial banking (corporate risk assessment, borrower screening, credit structuring).
+        </div>
+        <div>
+          <strong>Empirical Policy Domains</strong>
+          Fiscal stimulus &amp; taxation, urban housing &amp; transit-oriented development (TOD), climate/aquaculture risk, and trade complexity.
+        </div>
+        <div>
+          <strong>Reproducible Data Stack</strong>
+          End-to-end automated financial pipelines (<code>Python</code> &middot; <code>DuckDB</code>) and bilingual (<code>VI/EN</code>) replication packages (<code>Stata</code> &middot; <code>R</code> &middot; <code>LaTeX</code>).
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Agenda Overview -->
+    <section id="agenda">
+      <div class="section-header">
+        <h2>Research Agenda &amp; Policy Domains</h2>
+        <span class="section-note">Connecting institutional credit frictions with quasi-experimental evaluation.</span>
+      </div>
+
+      <div class="agenda-grid">
+        <div class="agenda-card">
+          <div class="agenda-num">01 &middot; FISCAL POLICY</div>
+          <h3>Tax Stimulus &amp; Firm Dynamics</h3>
+          <p>Evaluating statutory VAT rate reductions (10% to 8%) on firm revenue, margins, survival, and employment across product complexity tiers.</p>
+        </div>
+        <div class="agenda-card">
+          <div class="agenda-num">02 &middot; URBAN ECONOMICS</div>
+          <h3>Informality, TOD &amp; Affordability</h3>
+          <p>Measuring infrastructure/Metro Line 1 capitalization, spatial socio-economic layering, and mortgage credit exclusion across 34 provinces.</p>
+        </div>
+        <div class="agenda-card">
+          <div class="agenda-num">03 &middot; HOUSEHOLD RISK</div>
+          <h3>Insurance &amp; Credit Constraints</h3>
+          <p>Diagnosing take-up bottlenecks in subsidised aquaculture insurance, health shock protection, and low-income housing credit gaps.</p>
+        </div>
+        <div class="agenda-card">
+          <div class="agenda-num">04 &middot; STRUCTURAL CHANGE</div>
+          <h3>Economic Complexity &amp; Trade</h3>
+          <p>Modeling product-level export competitiveness transitions using trade network metrics, firm panels, and institutional indicators.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Current Research -->
+    <section id="research">
+      <div class="section-header">
+        <h2>Working Papers &amp; Current Research</h2>
+        <span class="section-note">Preliminary works in progress; not peer reviewed unless stated.</span>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter research by domain">
+        <button class="filter-btn active" data-filter="all">All Studies (6)</button>
+        <button class="filter-btn" data-filter="fiscal">Fiscal Policy &amp; Complexity (3)</button>
+        <button class="filter-btn" data-filter="urban">Urban Economics, Housing &amp; TOD (2)</button>
+        <button class="filter-btn" data-filter="risk">Climate &amp; Household Risk (1)</button>
+      </div>
+
+      <div class="paper-list">
+
+        <!-- Paper 1 -->
+        <article class="paper-card" data-category="fiscal">
+          <div class="paper-meta-top">
+            <span class="paper-venue">Master&rsquo;s Thesis, University of Economics Ho Chi Minh City (UEH), 2026</span>
+            <span class="paper-status">Working Draft &middot; Re-verifying Estimates</span>
+          </div>
+          <h3 class="paper-title">Vietnam&rsquo;s VAT Cut and Firm Performance</h3>
+          <p class="paper-question">
+            <strong>Research Question:</strong> How did the 2022&ndash;2024 statutory reduction of the value-added tax (VAT) rate from 10% to 8% relate to firm revenue, profitability, survival, and employment?
+          </p>
+          <div class="method-tags">
+            <span class="tag">TWFE DiD</span>
+            <span class="tag">Event Study</span>
+            <span class="tag">Synthetic DiD</span>
+            <span class="tag">PSM-DiD</span>
+            <span class="tag">Triple-Diff (DDD)</span>
+            <span class="tag">Survival Analysis</span>
+            <span class="tag">VES Panel 2018&ndash;2024</span>
+          </div>
+          <div class="paper-actions">
+            <a class="btn-link primary" href="https://truong-nhat-duy.github.io/vat-reduction-impact-post-covid19-vietnam-web/" target="_blank" rel="noopener">Website &amp; Full Text</a>
+            <span class="btn-link muted">Thesis Repo (Private)</span>
+            <button class="btn-link" onclick="copyBib('vat2026')">Copy BibTeX</button>
+          </div>
+          <details class="paper-details">
+            <summary>Identification Design &amp; Data Scope</summary>
+            <p>
+              Exploits sector-based eligibility criteria under Vietnam&rsquo;s post-COVID-19 fiscal stimulus decrees using longitudinal firm-level records from the Vietnam Enterprise Survey (VES, 2018&ndash;2024; restricted microdata). Combines TWFE difference-in-differences, dynamic event studies, Synthetic DiD, propensity-score-matched DiD, triple-differences, and duration models with placebo and firm-size heterogeneity checks.
+            </p>
+          </details>
+        </article>
+
+        <!-- Paper 2 -->
+        <article class="paper-card" data-category="fiscal">
+          <div class="paper-meta-top">
+            <span class="paper-venue">Working Paper &amp; Open Replication Package</span>
+            <span class="paper-status">Code &amp; LaTeX Manuscript Available</span>
+          </div>
+          <h3 class="paper-title">Vietnam VAT Stimulus and Economic Complexity</h3>
+          <p class="paper-question">
+            <strong>Research Question:</strong> How does product sophistication moderate firm-level operational responses to Vietnam&rsquo;s 2022&ndash;2025 VAT reduction (10% to 8%)?
+          </p>
+          <div class="method-tags">
+            <span class="tag">PyFixest</span>
+            <span class="tag">Triple-Difference</span>
+            <span class="tag">EconML CausalForestDML</span>
+            <span class="tag">Harvard Atlas PCI</span>
+          </div>
+          <div class="paper-actions">
+            <a class="btn-link primary" href="https://github.com/truong-nhat-duy/vietnam-vat-stimulus-complexity" target="_blank" rel="noopener">Replication Repository</a>
+            <button class="btn-link" onclick="copyBib('vatpci2026')">Copy BibTeX</button>
+          </div>
+          <details class="paper-details">
+            <summary>Identification Design &amp; Data Scope</summary>
+            <p>
+              Integrates Vietnamese enterprise panel data with the Harvard Growth Lab Product Complexity Index (PCI) to test whether firms producing higher-complexity goods exhibit distinct pass-through, margin, and investment responses to temporary consumption tax cuts, estimating heterogeneous treatment effects via Causal Forests (<code>EconML</code>).
+            </p>
+          </details>
+        </article>
+
+        <!-- Paper 3 -->
+        <article class="paper-card" data-category="urban">
+          <div class="paper-meta-top">
+            <span class="paper-venue">Collaborative Research with Dr. Huynh The Du (2025&ndash;2026)</span>
+            <span class="paper-status">Working Project &middot; Interactive GIS Live</span>
+          </div>
+          <h3 class="paper-title">Informality, Infrastructure Capitalization, and Housing Affordability in Urban Vietnam</h3>
+          <p class="paper-question">
+            <strong>Research Question:</strong> How do informal self-provision, state-led street and Metro upgrading, and mortgage underwriting constraints shape housing prices and affordability across Ho Chi Minh City (2011&ndash;2026) and Vietnam&rsquo;s 34 post-2025 provinces?
+          </p>
+          <div class="method-tags">
+            <span class="tag">Semi-Log Hedonic</span>
+            <span class="tag">Spatial Probit</span>
+            <span class="tag">Time-Dummy HPI</span>
+            <span class="tag">Standardized PIR (40&ndash;120 m&sup2;)</span>
+            <span class="tag">Credit-Adjusted HAI</span>
+            <span class="tag">Metro Line 1 GIS</span>
+          </div>
+          <div class="paper-actions">
+            <a class="btn-link primary" href="https://truong-nhat-duy.github.io/vietnam-urban-housing-affordability/" target="_blank" rel="noopener">Interactive Web GIS</a>
+            <span class="btn-link muted">Repo (Private)</span>
+            <button class="btn-link" onclick="copyBib('housing2026')">Copy BibTeX</button>
+          </div>
+          <details class="paper-details">
+            <summary>Identification Design &amp; Data Scope</summary>
+            <p>
+              Combines longitudinal HCMC inner-city listings (Q4 2011 archival vs. 2026 online asking data) with 25,851 multi-portal listings across 34 provinces, road-network GIS layers, Metro Line 1 station buffers, and GSO VHLSS/KSMS income quintiles. Quantifies accessibility &ldquo;windfall gains&rdquo;, spatial socio-economic layering, and credit exclusion thresholds under commercial mortgage rules.
+            </p>
+          </details>
+        </article>
+
+        <!-- Paper 4 -->
+        <article class="paper-card" data-category="urban">
+          <div class="paper-meta-top">
+            <span class="paper-venue">Master of Public Policy (MPP) Thesis, Fulbright University Vietnam</span>
+            <span class="paper-status">In Progress</span>
+          </div>
+          <h3 class="paper-title">Metro Line 1 and Housing Asking Prices, Ho Chi Minh City</h3>
+          <p class="paper-question">
+            <strong>Research Question:</strong> How do residential asking prices vary with network access to a Metro station after line opening, and what does that imply for land value capture (LVC) design under Transit-Oriented Development (TOD)?
+          </p>
+          <div class="method-tags">
+            <span class="tag">Hedonic Fixed Effects</span>
+            <span class="tag">Spatial Econometrics</span>
+            <span class="tag">Covariate Matching</span>
+            <span class="tag">TOD / Land Value Capture</span>
+          </div>
+          <div class="paper-actions">
+            <a class="btn-link primary" href="https://truong-nhat-duy.github.io/metro1-hcmc-site/" target="_blank" rel="noopener">Interactive Corridor Site</a>
+            <span class="btn-link muted">TOD-LVC Repo (Private)</span>
+            <button class="btn-link" onclick="copyBib('metro2026')">Copy BibTeX</button>
+          </div>
+          <details class="paper-details">
+            <summary>Identification Design &amp; Data Scope</summary>
+            <p>
+              Analyzes geocoded online asking prices collected following the commercial opening of HCMC Metro Line 1 (22 December 2024). Uses fine-grained spatial fixed effects, spatial autoregressive specifications, and covariate matching in Python and R. Estimates represent conditional spatial differences rather than causal effects of transit construction.
+            </p>
+          </details>
+        </article>
+
+        <!-- Paper 5 -->
+        <article class="paper-card" data-category="risk">
+          <div class="paper-meta-top">
+            <span class="paper-venue">Working Paper v0.1 (November 2026)</span>
+            <span class="paper-status">Working Paper &amp; Website</span>
+          </div>
+          <h3 class="paper-title">Why Subsidised Aquaculture Insurance Does Not Reach Farmers, Mekong Delta</h3>
+          <p class="paper-question">
+            <strong>Research Question:</strong> Why does premium-subsidised insurance for shrimp and pangasius barely reach Mekong Delta farmers, and would hazard-based parametric triggers and risk-based pricing perform better?
+          </p>
+          <div class="method-tags">
+            <span class="tag">Synthetic DiD</span>
+            <span class="tag">ROC / AUC Basis Risk</span>
+            <span class="tag">Index Insurance</span>
+            <span class="tag">VHLSS 2002&ndash;2024</span>
+            <span class="tag">ERA5 &middot; IBTrACS &middot; SPEI</span>
+          </div>
+          <div class="paper-actions">
+            <a class="btn-link primary" href="https://truong-nhat-duy.github.io/subsidised-aquaculture-insurance-mekong-delta/" target="_blank" rel="noopener">Project Website</a>
+            <a class="btn-link" href="https://github.com/truong-nhat-duy/subsidised-aquaculture-insurance-mekong-delta" target="_blank" rel="noopener">GitHub Repository</a>
+            <button class="btn-link" onclick="copyBib('aqua2026')">Copy BibTeX</button>
+          </div>
+          <details class="paper-details">
+            <summary>Identification Design &amp; Data Scope</summary>
+            <p>
+              Links VHLSS household panels (2002&ndash;2024; restricted) with gridded climate and hydro-meteorological hazard layers (ERA5, IBTrACS, CHIRPS/SPEI) to evaluate take-up bottlenecks in Vietnam&rsquo;s pilot agricultural insurance schemes and quantify basis risk across candidate weather/salinity index triggers.
+            </p>
+          </details>
+        </article>
+
+        <!-- Paper 6 -->
+        <article class="paper-card" data-category="fiscal">
+          <div class="paper-meta-top">
+            <span class="paper-venue">Working Paper &amp; Interactive Atlas (2015&ndash;2024)</span>
+            <span class="paper-status">Paper &amp; Dashboard Live</span>
+          </div>
+          <h3 class="paper-title">Vietnam Competitiveness Atlas, 2015&ndash;2024</h3>
+          <p class="paper-question">
+            <strong>Research Question:</strong> Which products that Vietnam does not yet export competitively are most likely to become competitive, and which capability and institutional indicators predict the transition?
+          </p>
+          <div class="method-tags">
+            <span class="tag">Two-Way FE LPM</span>
+            <span class="tag">ML Transition Prediction</span>
+            <span class="tag">Harvard Trade Atlas</span>
+            <span class="tag">VES &middot; VietFin &middot; WDI/WGI</span>
+          </div>
+          <div class="paper-actions">
+            <a class="btn-link primary" href="https://truong-nhat-duy.github.io/vn-competitiveness-atlas/" target="_blank" rel="noopener">Interactive Dashboard</a>
+            <a class="btn-link" href="https://truong-nhat-duy.github.io/vn-competitiveness-atlas/paper.html" target="_blank" rel="noopener">Read Paper</a>
+            <a class="btn-link" href="https://github.com/truong-nhat-duy/vn-competitiveness-atlas" target="_blank" rel="noopener">GitHub Repository</a>
+            <button class="btn-link" onclick="copyBib('atlas2026')">Copy BibTeX</button>
+          </div>
+          <details class="paper-details">
+            <summary>Identification Design &amp; Data Scope</summary>
+            <p>
+              Combines bilateral trade flows from Harvard Growth Lab&rsquo;s Trade Atlas with sector aggregates from the Vietnam Enterprise Survey, listed-firm financial ratios (VietFin), and World Bank WDI/WGI indicators. Estimates two-way fixed effects linear probability models alongside out-of-sample machine learning classifiers; estimates represent conditional predictive associations.
+            </p>
+          </details>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Earlier and Course Projects -->
+    <section id="earlier">
+      <div class="section-header">
+        <h2>Earlier &amp; Graduate Course Projects</h2>
+        <span class="section-note">Replication scripts and LaTeX manuscripts available on GitHub.</span>
+      </div>
+
+      <div class="compact-list">
+        <div class="compact-item">
+          <div class="compact-period">Dec 2025 &ndash; Apr 2026</div>
+          <div class="compact-body">
+            <h3><a href="https://github.com/truong-nhat-duy/housing-credit-constraints-low-income-households-vietnam" target="_blank" rel="noopener">Housing Credit Constraints of Low-Income Urban Households</a></h3>
+            <p>Examines the credit-policy gap (&ldquo;missing middle&rdquo;) and housing cost burden in urban Vietnam using <strong>Heckman two-step selection models</strong> in <code>Stata</code> and <code>LaTeX</code>. <em>(Thesis proposal &amp; draft)</em></p>
+          </div>
+        </div>
+
+        <div class="compact-item">
+          <div class="compact-period">Dec 2025 &ndash; Mar 2026</div>
+          <div class="compact-body">
+            <h3><a href="https://github.com/truong-nhat-duy/health-insurance-out-of-pocket-spending-vietnam" target="_blank" rel="noopener">Health Insurance and Out-of-Pocket Spending in Vietnam and Thailand</a></h3>
+            <p>Causal and distributional evaluation of public health insurance coverage using <strong>IV-2SLS, quantile regression, propensity score matching, and TWFE</strong> on <strong>VHLSS 2024 &amp; TVSEP</strong> panels in <code>Stata</code>/<code>LaTeX</code>. <em>(Group research project, 4 authors)</em></p>
+          </div>
+        </div>
+
+        <div class="compact-item">
+          <div class="compact-period">Oct &ndash; Dec 2025</div>
+          <div class="compact-body">
+            <h3><a href="https://github.com/truong-nhat-duy/residential-electricity-demand-qaids-tou-vietnam" target="_blank" rel="noopener">Residential Electricity Demand with Time-of-Use Pricing</a></h3>
+            <p>Estimates household price and expenditure elasticities using an extended <strong>QAIDS</strong> demand system and time-of-use (TOU) tariff schedules on <strong>VHLSS 2022</strong> in <code>Stata</code> and <code>LaTeX</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Data Tools, Open Archives & Research Workflows -->
+    <section id="tools">
+      <div class="section-header">
+        <h2>Data Infrastructure, Open Archives &amp; Workflows</h2>
+        <span class="section-note">Open-source pipelines and reproducible research tooling.</span>
+      </div>
+
+      <div class="tools-grid">
+        <div class="tool-card">
+          <div>
+            <h3><a href="https://github.com/truong-nhat-duy/vietfin-analytics" target="_blank" rel="noopener">VietFin Analytics</a></h3>
+            <p>An end-to-end Modern Data Stack (<code>Python</code> &middot; <code>DuckDB</code> &middot; <code>SQL</code>) pipeline that collects, standardizes, and analyzes audited financial statements of publicly listed companies in Vietnam.</p>
+          </div>
+          <div class="method-tags" style="margin-bottom:0;">
+            <span class="tag">Python</span>
+            <span class="tag">DuckDB</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Public Template</span>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <div>
+            <h3><a href="https://github.com/truong-nhat-duy/Research-Data-Aggregato" target="_blank" rel="noopener">Research-Data-Aggregato</a></h3>
+            <p>An open archive of economic research datasets, structured literature syntheses, and nascent empirical research notes curated under an MIT license.</p>
+          </div>
+          <div class="method-tags" style="margin-bottom:0;">
+            <span class="tag">Open Archive</span>
+            <span class="tag">Literature Synthesis</span>
+            <span class="tag">MIT License</span>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <div>
+            <h3><a href="https://github.com/truong-nhat-duy/academic-research-skills" target="_blank" rel="noopener">Academic Research Skills &amp; Output Suite</a></h3>
+            <p>AI-assisted reproducible research workflows (Claude Code &amp; Antigravity) for bilingual (<code>VI/EN</code>) theses, journal manuscripts, policy briefs, and interactive research websites.</p>
+          </div>
+          <div class="method-tags" style="margin-bottom:0;">
+            <span class="tag">Python</span>
+            <span class="tag">LaTeX</span>
+            <span class="tag">Reproducible Research</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Econometric Stack -->
+    <section id="background">
+      <div class="section-header">
+        <h2>Education, Experience &amp; Quantitative Stack</h2>
+      </div>
+
+      <div class="two-col">
+        <div class="info-box">
+          <h3>Academic Training &amp; Industry Background</h3>
+          <div class="edu-item">
+            <div class="edu-degree">Master of Public Policy (MPP)</div>
+            <div class="edu-inst">Fulbright University Vietnam &middot; 2025&ndash;2027</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-degree">Master in Development Economics (MDE)</div>
+            <div class="edu-inst">University of Economics Ho Chi Minh City (UEH) &middot; 2025&ndash;2026</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-degree">B.A. in Economics (Development Economics) &amp; B.A. in Finance and Banking</div>
+            <div class="edu-inst">University of Economics Ho Chi Minh City (UEH)</div>
+          </div>
+          <div class="edu-item" style="padding-top:0.65rem; border-top:1px solid var(--border-light);">
+            <div class="edu-degree">Commercial Banking &amp; Credit Risk (~11 Years)</div>
+            <div class="edu-inst">Credit Analyst &amp; Corporate Relationship Manager in Vietnam &mdash; underwriting, financial statement diagnostics, and credit risk evaluation.</div>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <h3>Econometric Methods &amp; Software</h3>
+          <div class="skill-group">
+            <strong>Causal Inference &amp; Microeconometrics</strong>
+            Difference-in-Differences (TWFE, DDD, PSM-DiD), Event Studies, Synthetic DiD, Instrumental Variables (IV-2SLS), Covariate Matching, Heckman Selection, Quantile Regression, QAIDS Demand Systems, Survival Analysis.
+          </div>
+          <div class="skill-group">
+            <strong>Spatial, Urban &amp; Causal Machine Learning</strong>
+            Hedonic Pricing &amp; Affordability Indices (HPI, PIR, HAI), Spatial Econometrics &amp; GIS, Causal Forests (<code>EconML</code> CausalForestDML), High-Dimensional Fixed Effects (<code>PyFixest</code>).
+          </div>
+          <div class="skill-group" style="margin-bottom:0;">
+            <strong>Programming, Databases &amp; Typesetting</strong>
+            <code>Stata</code> &middot; <code>R</code> &middot; <code>Python</code> &middot; <code>SQL</code> &middot; <code>DuckDB</code> &middot; <code>LaTeX</code> &middot; Languages: Vietnamese (Native), English (Professional Working Proficiency).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        &copy; 2026&ndash;2027 Truong Nhat Duy &middot; Ho Chi Minh City, Vietnam.
+        <br />
+        <span>Restricted survey microdata (VHLSS, TVSEP, VES) are not distributed; see individual repositories for replication instructions.</span>
+      </div>
+      <div>
+        <a href="https://github.com/truong-nhat-duy" target="_blank" rel="noopener">GitHub</a> &middot;
+        <a href="https://orcid.org/0009-0008-0095-7052" target="_blank" rel="noopener">ORCID</a> &middot;
+        <a href="https://linkedin.com/in/truongnhatduy" target="_blank" rel="noopener">LinkedIn</a> &middot;
+        <a href="mailto:truongnhatduy@gmail.com">Email</a>
+      </div>
+    </footer>
+
+  </main>
+
+  <div id="toast" role="status" aria-live="polite">BibTeX citation copied to clipboard.</div>
+
+  <script>
+    // Domain Filter for Current Research
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const paperCards = document.querySelectorAll('.paper-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+
+        paperCards.forEach((card) => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // BibTeX Citation Snippets
+    const bibEntries = {
+      vat2026: `@mastersthesis{truong_2026_vat_firm,
+  author = {Truong, Nhat Duy},
+  title  = {Vietnam's VAT Cut and Firm Performance},
+  school = {University of Economics Ho Chi Minh City (UEH)},
+  year   = {2026},
+  url    = {https://truong-nhat-duy.github.io/vat-reduction-impact-post-covid19-vietnam-web/}
+}`,
+      vatpci2026: `@unpublished{truong_2026_vat_complexity,
+  author = {Truong, Nhat Duy},
+  title  = {Vietnam VAT Stimulus and Economic Complexity},
+  year   = {2026},
+  note   = {Working paper and replication package, GitHub: https://github.com/truong-nhat-duy/vietnam-vat-stimulus-complexity}
+}`,
+      housing2026: `@unpublished{truong_huynh_2026_vietnam_housing,
+  author = {Truong, Nhat Duy and Huynh, The Du},
+  title  = {Informality, Infrastructure Capitalization, and Housing Affordability in Urban Vietnam},
+  year   = {2026},
+  note   = {Working project, UEH & Fulbright University Vietnam. Interactive GIS: https://truong-nhat-duy.github.io/vietnam-urban-housing-affordability/}
+}`,
+      metro2026: `@mastersthesis{truong_2026_metro1_hcmc,
+  author = {Truong, Nhat Duy},
+  title  = {Metro Line 1 and Housing Asking Prices, Ho Chi Minh City},
+  school = {Fulbright University Vietnam},
+  year   = {2026},
+  url    = {https://truong-nhat-duy.github.io/metro1-hcmc-site/}
+}`,
+      aqua2026: `@unpublished{truong_2026_aquaculture_insurance,
+  author = {Truong, Nhat Duy},
+  title  = {Why Subsidised Aquaculture Insurance Does Not Reach Farmers, Mekong Delta},
+  year   = {2026},
+  note   = {Working paper v0.1, GitHub: https://github.com/truong-nhat-duy/subsidised-aquaculture-insurance-mekong-delta}
+}`,
+      atlas2026: `@unpublished{truong_2026_competitiveness_atlas,
+  author = {Truong, Nhat Duy},
+  title  = {Vietnam Competitiveness Atlas, 2015--2024},
+  year   = {2026},
+  note   = {Working paper and interactive dashboard: https://truong-nhat-duy.github.io/vn-competitiveness-atlas/}
+}`
+    };
+
+    function copyBib(key) {
+      const text = bibEntries[key];
+      if (!text) return;
+      navigator.clipboard.writeText(text).then(() => {
+        const toast = document.getElementById('toast');
+        toast.classList.add('show');
+        setTimeout(() => {
+          toast.classList.remove('show');
+        }, 2600);
+      });
+    }
+  </script>
+</body>
+</html>
