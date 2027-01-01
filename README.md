@@ -1,11 +1,14 @@
 <p align="center">
   <img src="docs/images/banner.svg" width="100%" alt="Truong Nhat Duy - Applied Economist">
   <br/>
-  <a href="https://github.com/truong-nhat-duy">
+  <a href="https://truong-nhat-duy.github.io/truong-nhat-duy/">
     <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2200&pause=100&multiline=true&center=true&width=720&height=82&lines=Truong+Nhat+Duy;Applied+Economist+%C2%B7+Public+Policy+%C2%B7+Development+Economics;Empirical+Policy+Evaluation+in+Vietnam+%7C+Causal+Inference+%7C+Credit+Risk" alt="Typing SVG" />
   </a>
   <br/>
 
+  <a href="https://truong-nhat-duy.github.io/truong-nhat-duy/">
+    <img src="https://img.shields.io/badge/Academic_Portfolio-Website-1E3A8A?style=flat-square&logo=googlechrome&logoColor=white" alt="Academic Portfolio">
+  </a>
   <a href="https://orcid.org/0009-0008-0095-7052">
     <img src="https://img.shields.io/badge/ORCID-0009--0008--0095--7052-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID">
   </a>
@@ -29,10 +32,10 @@ I study how public policy changes outcomes for firms and households in Vietnam. 
 
 > *I state the estimand first, use the simplest design that identifies it, and say plainly when the data support only a conditional association.*
 
-* 💼 **Banking & Credit Underwriting:** ~11 years in Vietnamese commercial banking (credit analysis, borrower screening, corporate risk assessment).
-* 🎓 **Empirical Policy Evaluation:** Fiscal policy & taxation, household finance, urban housing & mass transit (TOD & land value capture), climate/agricultural risk, and economic complexity.
-* 💻 **Reproducible Research & Data Stack:** Building automated financial pipelines (`Python` · `DuckDB`) and bilingual (`VI/EN`) empirical replication workflows (`Stata` · `R` · `Python` · `LaTeX`).
-* 📌 **Featured Repositories:** [VietFin Analytics](https://github.com/truong-nhat-duy/vietfin-analytics) · [VAT Stimulus & Complexity](https://github.com/truong-nhat-duy/vietnam-vat-stimulus-complexity) · [Aquaculture Insurance (Mekong Delta)](https://github.com/truong-nhat-duy/subsidised-aquaculture-insurance-mekong-delta) · [Vietnam Competitiveness Atlas](https://github.com/truong-nhat-duy/vn-competitiveness-atlas) · [Metro Line 1 HCMC](https://github.com/truong-nhat-duy/metro1-hcmc-site) · [Vietnam Housing Affordability GIS](https://truong-nhat-duy.github.io/vietnam-urban-housing-affordability/) · [Research-Data-Aggregato](https://github.com/truong-nhat-duy/Research-Data-Aggregato).
+- 💼 **Banking & Credit Underwriting:** ~11 years in Vietnamese commercial banking (credit analysis, borrower screening, corporate risk assessment).
+- 🎓 **Empirical Policy Evaluation:** Fiscal policy & taxation, household finance, urban housing & mass transit (TOD & land value capture), climate/agricultural risk, and economic complexity.
+- 💻 **Reproducible Research & Data Stack:** Building automated financial pipelines (`Python` · `DuckDB`) and bilingual (`VI/EN`) empirical replication workflows (`Stata` · `R` · `Python` · `LaTeX`).
+- 📌 **Featured Repositories:** [VietFin Analytics](https://github.com/truong-nhat-duy/vietfin-analytics) · [VAT Stimulus & Complexity](https://github.com/truong-nhat-duy/vietnam-vat-stimulus-complexity) · [Aquaculture Insurance (Mekong Delta)](https://github.com/truong-nhat-duy/subsidised-aquaculture-insurance-mekong-delta) · [Vietnam Competitiveness Atlas](https://github.com/truong-nhat-duy/vn-competitiveness-atlas) · [Metro Line 1 HCMC](https://github.com/truong-nhat-duy/metro1-hcmc-site) · [Vietnam Housing Affordability GIS](https://truong-nhat-duy.github.io/vietnam-urban-housing-affordability/) · [Research-Data-Aggregato](https://github.com/truong-nhat-duy/Research-Data-Aggregato).
 
 ---
 
