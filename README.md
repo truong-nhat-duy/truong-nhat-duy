@@ -36,9 +36,9 @@ I study how public policy changes outcomes for firms and households in Vietnam. 
 > *I state the estimand first, use the simplest design that identifies it, and say plainly when the data support only a conditional association.*
 
 - 💼 **Banking & Credit Underwriting:** ~11 years in Vietnamese commercial banking (credit analysis, borrower screening, corporate risk assessment).
-- 🎓 **Empirical Policy Evaluation:** Taxation, household finance, urban transport (TOD & land value capture), climate/agricultural risk, and economic complexity.
+- 🎓 **Empirical Policy Evaluation:** Taxation, household finance, urban housing & transport (TOD & land value capture), climate/agricultural risk, and economic complexity.
 - 💻 **Reproducible Research & Data Stack:** Building automated financial pipelines (`Python` · `DuckDB`) and bilingual (`VI/EN`) empirical replication workflows (`Stata` · `R` · `Python` · `LaTeX`).
-- 📌 **Featured Repositories:** [VietFin Analytics](https://github.com/truong-nhat-duy/vietfin-analytics) · [VAT Stimulus & Complexity](https://github.com/truong-nhat-duy/vietnam-vat-stimulus-complexity) · [Aquaculture Insurance (Mekong Delta)](https://github.com/truong-nhat-duy/subsidised-aquaculture-insurance-mekong-delta) · [Vietnam Competitiveness Atlas](https://github.com/truong-nhat-duy/vn-competitiveness-atlas) · [Metro Line 1 HCMC](https://github.com/truong-nhat-duy/metro1-hcmc-site) · [Research-Data-Aggregato](https://github.com/truong-nhat-duy/Research-Data-Aggregato).
+- 📌 **Featured Repositories:** [VietFin Analytics](https://github.com/truong-nhat-duy/vietfin-analytics) · [VAT Stimulus & Complexity](https://github.com/truong-nhat-duy/vietnam-vat-stimulus-complexity) · [Aquaculture Insurance (Mekong Delta)](https://github.com/truong-nhat-duy/subsidised-aquaculture-insurance-mekong-delta) · [Vietnam Competitiveness Atlas](https://github.com/truong-nhat-duy/vn-competitiveness-atlas) · [Metro Line 1 HCMC](https://github.com/truong-nhat-duy/metro1-hcmc-site) · [Vietnam Housing Affordability GIS](https://truong-nhat-duy.github.io/vietnam-urban-housing-affordability/) · [Research-Data-Aggregato](https://github.com/truong-nhat-duy/Research-Data-Aggregato).
 
 ---
 
@@ -101,6 +101,23 @@ I study how public policy changes outcomes for firms and households in Vietnam. 
       <b>Design:</b> Hedonic models with location fixed effects, spatial models and matching (<code>Python</code> & <code>R</code>). Results are conditional differences, not causal effects of the Metro.<br/><br/>
       <img src="https://img.shields.io/badge/Hedonic_FE-black?style=flat-square"> <img src="https://img.shields.io/badge/Spatial_Models-black?style=flat-square"> <img src="https://img.shields.io/badge/Matching-black?style=flat-square"><br/><br/>
       <b>Status:</b> In progress.
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top">
+      <b>Informality, Infrastructure Capitalization, and Housing Affordability in Urban Vietnam</b><br/>
+      <i>Collaborative Project with Dr. Huynh The Du (2025–2026)</i><br/><br/>
+      <a href="https://truong-nhat-duy.github.io/vietnam-urban-housing-affordability/"><img src="https://img.shields.io/badge/Interactive_GIS-black?style=flat-square&logo=github&logoColor=white" alt="Interactive GIS"></a><br/>
+      <img src="https://img.shields.io/badge/Repo-Private-22272e?style=flat-square&logo=github&logoColor=white" alt="Private">
+    </td>
+    <td align="left" valign="top">
+      <b>Question:</b> How do informal self-provision, state-led street/Metro upgrading, and mortgage underwriting constraints shape housing prices and affordability across HCMC (2011–2026) and Vietnam's 34 provinces?<br/><br/>
+      <b>Data:</b> Multi-portal online asking prices (<i>N</i> = 25,851), 2011 archival HCMC listings, GIS layers, and GSO VHLSS/KSMS surveys <i>(microdata not distributed)</i>.
+    </td>
+    <td align="left" valign="top">
+      <b>Design:</b> Spatial Probit, semi-log Hedonic pricing, time-dummy HPI, standardized-basket PIR (40–120 m²), and credit-adjusted HAI (<code>Python</code> & <code>LaTeX</code>). Estimates capture conditional capitalization and affordability gradients.<br/><br/>
+      <img src="https://img.shields.io/badge/Hedonic_Pricing-black?style=flat-square"> <img src="https://img.shields.io/badge/Spatial_Probit-black?style=flat-square"> <img src="https://img.shields.io/badge/HPI_%26_HAI-black?style=flat-square"><br/><br/>
+      <b>Status:</b> Working manuscript & interactive GIS (not peer reviewed).
     </td>
   </tr>
   <tr>
@@ -187,18 +204,6 @@ I study how public policy changes outcomes for firms and households in Vietnam. 
       <img alt="Stars" src="https://img.shields.io/github/stars/truong-nhat-duy/residential-electricity-demand-qaids-tou-vietnam?style=flat-square&labelColor=black"/>
     </td>
   </tr>
-  <tr>
-    <td align="left" valign="top"><code>Sep 2025 – Present</code></td>
-    <td align="left" valign="top"><b>Housing Affordability in Ho Chi Minh City</b></td>
-    <td align="left" valign="top">
-      Research proposal, econometric code and listing-data pipeline <i>(collaborative project with Dr. Huynh The Du)</i>.<br/><br/>
-      <img src="https://img.shields.io/badge/Urban_Economics-black?style=flat-square"> <img src="https://img.shields.io/badge/Jupyter-black?style=flat-square&logo=jupyter&logoColor=white">
-    </td>
-    <td align="left" valign="top">
-      Ongoing; repository private<br/><br/>
-      <img src="https://img.shields.io/badge/Private-black?style=flat-square"/>
-    </td>
-  </tr>
 </table>
 
 ---
@@ -249,7 +254,7 @@ I study how public policy changes outcomes for firms and households in Vietnam. 
   <tr>
     <td align="left" valign="top"><b>Methods Used in Projects</b></td>
     <td align="left" valign="top">
-      Difference-in-Differences (TWFE, DDD, PSM-DiD) and Event Studies &middot; Synthetic DiD &middot; Matching &middot; Panel Fixed Effects &middot; IV-2SLS &middot; Quantile Regression &middot; Selection Models (Heckman) &middot; Demand Systems (QAIDS) &middot; Survival Analysis &middot; Spatial Econometrics &middot; Machine Learning for Prediction & Causal ML (<code>EconML</code> CausalForestDML, <code>PyFixest</code>)
+      Difference-in-Differences (TWFE, DDD, PSM-DiD) and Event Studies &middot; Synthetic DiD &middot; Matching &middot; Panel Fixed Effects &middot; IV-2SLS &middot; Quantile Regression &middot; Selection Models (Heckman) &middot; Demand Systems (QAIDS) &middot; Survival Analysis &middot; Hedonic Pricing & Affordability Indices (HPI, PIR, HAI) &middot; Spatial Econometrics &middot; Machine Learning for Prediction & Causal ML (<code>EconML</code> CausalForestDML, <code>PyFixest</code>)
     </td>
   </tr>
   <tr>
