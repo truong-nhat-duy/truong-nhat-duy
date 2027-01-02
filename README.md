@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="docs/images/banner.svg" width="100%" alt="Truong Nhat Duy - Applied Economist, Spatial GIS & Blue Economy">
   <br/>
   <a href="https://truong-nhat-duy.github.io/truong-nhat-duy/">

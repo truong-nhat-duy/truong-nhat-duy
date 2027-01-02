@@ -1,103 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%">
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%">
   <defs>
-    
     <linearGradient id="academicNavy" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#081224" />
-      <stop offset="55%" stop-color="#0F2544" />
-      <stop offset="100%" stop-color="#0A3D56" />
+      <stop offset="0%" stop-color="#081224"/>
+      <stop offset="55%" stop-color="#0F2544"/>
+      <stop offset="100%" stop-color="#0A3D56"/>
     </linearGradient>
-
-    
     <radialGradient id="gisGlow" cx="82%" cy="50%" r="42%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22" />
-      <stop offset="60%" stop-color="#14B8A6" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#081224" stop-opacity="0" />
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#14B8A6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#081224" stop-opacity="0"/>
     </radialGradient>
-
-    
     <pattern id="spatialGrid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#38BDF8" stroke-width="0.45" stroke-opacity="0.11" />
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#38BDF8" stroke-width="0.45" stroke-opacity="0.11"/>
     </pattern>
   </defs>
 
-  
-  <rect width="1200" height="300" rx="10" fill="url(#academicNavy)" />
-  <rect width="1200" height="300" rx="10" fill="url(#spatialGrid)" />
-  <rect width="1200" height="300" rx="10" fill="url(#gisGlow)" />
+  <rect width="1200" height="300" rx="10" fill="url(#academicNavy)"/>
+  <rect width="1200" height="300" rx="10" fill="url(#spatialGrid)"/>
+  <rect width="1200" height="300" rx="10" fill="url(#gisGlow)"/>
 
-  
-  <rect x="14" y="14" width="1172" height="272" rx="6" fill="none" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.32" />
-  <rect x="14" y="14" width="7" height="272" rx="2" fill="#D97706" />
+  <rect x="14" y="14" width="1172" height="272" rx="6" fill="none" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.32"/>
+  <rect x="14" y="14" width="7" height="272" rx="2" fill="#D97706"/>
 
-  
-  <g opacity="0.85">
-    
-    <path d="M 790 250 C 860 215, 920 265, 1005 225 C 1075 190, 1130 220, 1185 195" fill="none" stroke="#2DD4BF" stroke-width="1.3" stroke-opacity="0.38" />
-    <path d="M 775 268 C 855 235, 930 280, 1015 242 C 1085 210, 1135 238, 1185 215" fill="none" stroke="#0EA5E9" stroke-width="1.1" stroke-opacity="0.32" />
-    <path d="M 810 232 C 875 200, 935 245, 1015 205 C 1080 172, 1135 198, 1185 175" fill="none" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.24" stroke-dasharray="4 4" />
+  <!-- Đồ họa GIS & Blue Economy bên phải -->
+  <g opacity="0.88">
+    <path d="M 790 250 C 860 215, 920 265, 1005 225 C 1075 190, 1130 220, 1185 195" fill="none" stroke="#2DD4BF" stroke-width="1.3" stroke-opacity="0.4"/>
+    <path d="M 775 268 C 855 235, 930 280, 1015 242 C 1085 210, 1135 238, 1185 215" fill="none" stroke="#0EA5E9" stroke-width="1.1" stroke-opacity="0.34"/>
+    <path d="M 810 232 C 875 200, 935 245, 1015 205 C 1080 172, 1135 198, 1185 175" fill="none" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.25" stroke-dasharray="4 4"/>
 
-    
-    <circle cx="995" cy="142" r="88" fill="none" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.25" stroke-dasharray="5 4" />
-    <circle cx="995" cy="142" r="56" fill="#0EA5E9" fill-opacity="0.06" stroke="#2DD4BF" stroke-width="1.1" stroke-opacity="0.45" />
-    <circle cx="995" cy="142" r="24" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-width="1.2" stroke-opacity="0.7" />
+    <circle cx="995" cy="142" r="88" fill="none" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.25" stroke-dasharray="5 4"/>
+    <circle cx="995" cy="142" r="56" fill="#0EA5E9" fill-opacity="0.06" stroke="#2DD4BF" stroke-width="1.1" stroke-opacity="0.45"/>
+    <circle cx="995" cy="142" r="24" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-width="1.2" stroke-opacity="0.7"/>
 
-    
-    <line x1="885" y1="95" x2="995" y2="142" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.4" />
-    <line x1="995" y1="142" x2="1115" y2="105" stroke="#2DD4BF" stroke-width="1" stroke-opacity="0.45" />
-    <line x1="995" y1="142" x2="1068" y2="212" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.35" />
-    <line x1="885" y1="95" x2="935" y2="195" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.3" stroke-dasharray="3 3" />
+    <line x1="885" y1="95" x2="995" y2="142" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.4"/>
+    <line x1="995" y1="142" x2="1115" y2="105" stroke="#2DD4BF" stroke-width="1" stroke-opacity="0.45"/>
+    <line x1="995" y1="142" x2="1068" y2="212" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.35"/>
+    <line x1="885" y1="95" x2="935" y2="195" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.3" stroke-dasharray="3 3"/>
 
-    
-    <circle cx="995" cy="142" r="4.5" fill="#FBBF24" />
-    <circle cx="885" cy="95" r="3.5" fill="#38BDF8" />
-    <circle cx="1115" cy="105" r="3.5" fill="#2DD4BF" />
-    <circle cx="1068" cy="212" r="3.2" fill="#38BDF8" />
-    <circle cx="935" cy="195" r="3" fill="#94A3B8" />
+    <circle cx="995" cy="142" r="4.5" fill="#FBBF24"/>
+    <circle cx="885" cy="95" r="3.5" fill="#38BDF8"/>
+    <circle cx="1115" cy="105" r="3.5" fill="#2DD4BF"/>
+    <circle cx="1068" cy="212" r="3.2" fill="#38BDF8"/>
+    <circle cx="935" cy="195" r="3" fill="#94A3B8"/>
 
-    
     <text x="1006" y="137" fill="#FDE68A" font-family="monospace" font-size="10.5">TOD 500m / 1000m</text>
-    <text x="855" y="54" fill="#7DD3FC" font-family="Georgia, serif" font-style="italic" font-size="12.5" opacity="0.75">
-      τ(x) = E[Y(1) − Y(0) | X = x]
+    <text x="855" y="54" fill="#7DD3FC" font-family="Georgia, serif" font-style="italic" font-size="12.5" opacity="0.78">
+      &#964;(x) = E[Y(1) &#8722; Y(0) | X = x]
     </text>
-    <text x="855" y="72" fill="#5EEAD4" font-family="monospace" font-size="10" opacity="0.65">
-      10.7769° N, 106.7009° E · VNM-34 GIS
+    <text x="855" y="72" fill="#5EEAD4" font-family="monospace" font-size="10" opacity="0.68">
+      10.7769&#176; N, 106.7009&#176; E &#183; VNM-34 GIS
     </text>
   </g>
 
-  
+  <!-- Nội dung học thuật bên trái -->
   <text x="48" y="52" fill="#38BDF8" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="2.2">
-    APPLIED ECONOMIST · SPATIAL GIS · BLUE ECONOMY &amp; PUBLIC POLICY
+    APPLIED ECONOMIST &#183; SPATIAL GIS &#183; BLUE ECONOMY &amp; PUBLIC POLICY
   </text>
 
-  <text x="48" y="104" fill="#F8FAFC" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="40" font-weight="bold">
+  <text x="48" y="104" fill="#F8FAFC" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold">
     Truong Nhat Duy
   </text>
 
   <text x="48" y="138" fill="#E2E8F0" font-family="system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="500">
-    Empirical Policy Evaluation in Vietnam · Causal Inference · Spatial &amp; Blue Economics
+    Empirical Policy Evaluation in Vietnam &#183; Causal Inference &#183; Spatial &amp; Blue Economics
   </text>
 
-  <line x1="48" y1="158" x2="740" y2="158" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.38" />
+  <line x1="48" y1="158" x2="740" y2="158" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.38"/>
 
   <text x="48" y="186" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="14">
-    Master of Public Policy, Fulbright University Vietnam  ·  Master in Development Economics, UEH
+    Master of Public Policy, Fulbright University Vietnam  &#183;  Master in Development Economics, UEH
   </text>
   <text x="48" y="210" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13">
-    11 Years in Commercial Banking &amp; Credit Risk  |  Reproducible Stata · R · Python · GeoPandas · LaTeX
+    11 Years in Commercial Banking &amp; Credit Risk  |  Reproducible Stata &#183; R &#183; Python &#183; GeoPandas &#183; LaTeX
   </text>
 
-  
   <g transform="translate(48, 232)" font-family="monospace" font-size="11.5" font-weight="bold">
-    <rect x="0" y="0" width="146" height="26" rx="4" fill="#0F172A" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.6" />
+    <rect x="0" y="0" width="146" height="26" rx="4" fill="#0F172A" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.6"/>
     <text x="14" y="17" fill="#7DD3FC">SPATIAL GIS &amp; TOD</text>
 
-    <rect x="158" y="0" width="196" height="26" rx="4" fill="#0F172A" stroke="#2DD4BF" stroke-width="0.9" stroke-opacity="0.6" />
+    <rect x="158" y="0" width="196" height="26" rx="4" fill="#0F172A" stroke="#2DD4BF" stroke-width="0.9" stroke-opacity="0.6"/>
     <text x="172" y="17" fill="#5EEAD4">BLUE ECONOMY &amp; CLIMATE</text>
 
-    <rect x="366" y="0" width="154" height="26" rx="4" fill="#0F172A" stroke="#FBBF24" stroke-width="0.9" stroke-opacity="0.6" />
+    <rect x="366" y="0" width="154" height="26" rx="4" fill="#0F172A" stroke="#FBBF24" stroke-width="0.9" stroke-opacity="0.6"/>
     <text x="380" y="17" fill="#FDE68A">CAUSAL INFERENCE</text>
 
-    <rect x="532" y="0" width="176" height="26" rx="4" fill="#0F172A" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.5" />
+    <rect x="532" y="0" width="176" height="26" rx="4" fill="#0F172A" stroke="#94A3B8" stroke-width="0.9" stroke-opacity="0.5"/>
     <text x="546" y="17" fill="#E2E8F0">CREDIT &amp; FISCAL POLICY</text>
   </g>
 </svg>
